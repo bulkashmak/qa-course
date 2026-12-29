@@ -60,7 +60,6 @@ nav:
   - "1. Старт":
       - "1.1 Кто такой QA и зачем тестировать": lessons/1.1-what-is-qa.md
       - "1.2 Как устроены приложения: клиент-сервер": lessons/1.2-client-server.md
-      - "Схема: клиент-серверная архитектура": client-server-architecture.md
   - "2. Документация и тест-дизайн":
       - "2.1 Чек-лист": lessons/2.1-checklist.md
       - "2.2 Классы эквивалентности и граничные значения": lessons/2.2-equivalence-and-boundaries.md
