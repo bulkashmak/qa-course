@@ -1,0 +1,82 @@
+site_name: Курс QA
+site_url: https://bulkashmak.github.io/qa-course/
+
+theme:
+  name: material
+  language: ru
+  features:
+    - navigation.instant
+    - navigation.top
+    - navigation.footer
+    - navigation.sections
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Тёмная тема
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Светлая тема
+
+hooks:
+  - hooks/student_version.py # скрывает материалы ментора, полная версия: MENTOR=1
+
+plugins:
+  - search:
+      lang: ru
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - nl2br # перенос строки в тексте = перенос на странице, как в Obsidian
+  - sane_lists
+  - tables
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.magiclink
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  links:
+    anchors: warn
+
+nav:
+  - План курса: index.md
+  - "1. Старт":
+      - "1.1 Кто такой QA и зачем тестировать": lessons/1.1-what-is-qa.md
+      - "1.2 Как устроены приложения: клиент-сервер": lessons/1.2-client-server.md
+      - "Схема: клиент-серверная архитектура": client-server-architecture.md
+  - "2. Документация и тест-дизайн":
+      - "2.1 Чек-лист": lessons/2.1-checklist.md
+      - "2.2 Классы эквивалентности и граничные значения": lessons/2.2-equivalence-and-boundaries.md
+      - "2.3 Тест-дизайн: таблица решений, состояния, pairwise": lessons/2.3-decision-tables-states-pairwise.md
+      - "2.4 Тест-кейс": lessons/2.4-test-case.md
+      - "2.5 Виды тестирования": lessons/2.5-testing-types.md
+      - "2.6 Принципы тестирования": lessons/2.6-testing-principles.md
+  - "3. Web":
+      - "3.1 Как работает браузер: HTML, CSS, JS": lessons/3.1-how-browser-works.md
+      - "3.2 Баг-репорт": lessons/3.2-bug-report.md
+      - "3.3 Кросс-браузерность": lessons/3.3-cross-browser.md
+  - "4. Backend":
+      - "4.1 HTTP и HTTPS": lessons/4.1-http-https.md
+      - "4.3 API и REST": lessons/4.3-api-rest.md
+      - "4.4 Postman: коллекции, окружения, авторизация": lessons/4.4-postman.md
+      - "4.5 Аутентификация и авторизация": lessons/4.5-auth.md
+      - "4.6 DevTools: Network и хранилища": lessons/4.6-devtools-network-storage.md
+  - "10. Углублённо, по желанию":
+      - "10.1 Адаптив и типовые веб-проверки": lessons/10.1-responsive-and-web-checks.md
