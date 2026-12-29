@@ -1,6 +1,6 @@
 """Убирает материалы ментора из сборки.
 
-По умолчанию собирается версия для ученицы. Полная версия: MENTOR=1 mkdocs serve
+По умолчанию собирается версия для ученика. Полная версия: MENTOR=1 mkdocs serve
 
 Скрывается:
 - разделы из MENTOR_SECTIONS целиком
@@ -58,7 +58,7 @@ def strip_mentor(text, name):
         raise PluginError(f"{name}: не закрыт {START}")
     result = re.sub(r"\n{3,}", "\n\n", "\n".join(out))
     if re.search(r"для ментора|подготовка ментора", result, re.IGNORECASE):
-        raise PluginError(f"{name}: в версии для ученицы осталась заметка ментора")
+        raise PluginError(f"{name}: в версии для ученика осталась заметка ментора")
     return result
 
 

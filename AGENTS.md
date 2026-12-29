@@ -1,6 +1,6 @@
 # QA course
 
-A QA mentoring course in Russian, from zero to Junior QA. The repo owner is the mentor and teaches one student. The site is built with Material for MkDocs and deployed to GitHub Pages.
+A QA mentoring course in Russian, from zero to Junior QA. It is written for any student working with a mentor. The site is built with Material for MkDocs and deployed to GitHub Pages.
 
 ## Layout
 
@@ -35,16 +35,17 @@ The student version hides only these:
 - every `??? example` block
 - everything between `<!-- mentor -->` and `<!-- /mentor -->`, each on its own line
 
-Put answers, spoilers and mentor notes only there, never in plain paragraphs. For a collapsible block the student should see, use another type, such as `??? note`. The repo is public by the owner's choice, so answers are readable in the sources and hidden only on the site. Never commit secrets or personal details about the student. Don't link to the repo from the site.
+Put answers, spoilers and mentor notes only there, never in plain paragraphs. For a collapsible block the student should see, use another type, such as `??? note`. The repo is public by the owner's choice, so answers are readable in the sources and hidden only on the site. Never commit secrets or personal details about students. Don't link to the repo from the site.
 
 ## Writing lessons
 
 - Write in Russian. Use a plain hyphen « - », not an em dash, and «» quotes. Explain with everyday analogies (официант и кухня, охранник)
-- The student is «она» in mentor notes. Address her as «ты» in tasks
+- The course is for anyone: never assume who the reader is or their gender. Student-facing text says «ты» in the present tense or imperative, with no gendered forms (not «сделала», «сама», «уверена»). Mentor notes say «ученик». Lesson goals start with «После урока ты:»
+- Findings format: «что сделано → что произошло → что ожидалось»
 - Section order: header line → Цель урока → «Что сегодня не разбираем» → Подготовка ментора → Разминка → Теория → Практика → Домашнее задание → Вопросы для самопроверки → Связь со следующими уроками. Use an existing lesson as the model, for example `4.5-auth.md`
 - Give timings: 10-20 min of theory, 30-60 min of practice
 - Introduce a concept before any lesson relies on it
-- No programming code (JS, `pm.test`, console snippets) in new lessons for now: it is too early for the student. JSON request bodies are fine
+- No programming code (JS, `pm.test`, console snippets) in new lessons for now: it is too early at this point in the course. JSON request bodies are fine
 - Don't base new lessons on community practice sites (saucedemo, restful-booker, automationintesting.online and similar). The plan is to use something custom, not designed yet. Existing lessons still use those sites
 - There is no lesson 4.2 on purpose. Don't fill the gap or renumber lessons
 
