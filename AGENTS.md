@@ -35,7 +35,7 @@ The student version hides only these:
 - every `??? example` block
 - everything between `<!-- mentor -->` and `<!-- /mentor -->`, each on its own line
 
-Put answers, spoilers and mentor notes only there, never in plain paragraphs. For a collapsible block the student should see, use another type, such as `??? note`. The sources contain the answers, so the repo must stay private.
+Put answers, spoilers and mentor notes only there, never in plain paragraphs. For a collapsible block the student should see, use another type, such as `??? note`. The repo is public by the owner's choice, so answers are readable in the sources and hidden only on the site. Never commit secrets or personal details about the student. Don't link to the repo from the site.
 
 ## Writing lessons
 
